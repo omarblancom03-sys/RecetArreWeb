@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "RecetArreWeb",
   "resources": {
-    "hash": "sha256-RgLmVAuLasMazWb3RiGhnAV1+HEPkQzCdH2Lgzuw83I=",
+    "hash": "sha256-yxlIssfOt80uC1EDc3YONJJ0lkhSAQcWBoREYInLmV0=",
     "jsModuleNative": {
       "dotnet.native.js": "sha256-sn/g61GjVPhViOYQDkq1OMlk0eyS9r2Hi0qgU2o0HIU="
     },
@@ -69,7 +69,7 @@
       "System.Text.RegularExpressions.wasm": "sha256-VKL9Y6lQeg23eExgGxJAoR8gP9DXxnp8+/Mfiki+8Io=",
       "System.wasm": "sha256-T4iprIGorUAo1X44AS78i81rjTVY995cbd5O+yc1VDY=",
       "System.Private.CoreLib.wasm": "sha256-9Hq/Hxyt+T59D7cjatHHPh0fwb4eF9JacoFi9UG2l7c=",
-      "RecetArreWeb.wasm": "sha256-qQSKHLx7rhdGrNqh87xBOE1p46cKol7kTS211sKn8N0="
+      "RecetArreWeb.wasm": "sha256-eLbB4B3hSOmyb+Jm9HF+FbqH/6T7CDHX53iIj7fEEyY="
     }
   },
   "cacheBootResources": true,
