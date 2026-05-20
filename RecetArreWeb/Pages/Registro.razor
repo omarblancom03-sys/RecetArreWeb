@@ -66,7 +66,7 @@
 
                         <div class="text-center mt-3">
                             <span class="text-muted">¿Ya tienes cuenta?</span>
-                            <a class="link-brand fw-semibold ms-1" href="/login">Inicia sesión</a>
+                            <a class="link-brand fw-semibold ms-1" href="login">Inicia sesión</a>
                         </div>
                     </div>
                 </div>
@@ -105,7 +105,7 @@
                 authProvider.NotificarLogin(respuesta.Token);
 
                 // Redirigir a la página principal
-                navigation.NavigateTo("/");
+                navigation.NavigateTo(navigation.BaseUri);
             }
             else
             {

@@ -152,7 +152,7 @@
                                 <div class="text-center py-3 mb-4 border rounded-3 bg-light">
                                     <span class="bi bi-lock fs-4 text-muted d-block mb-2"></span>
                                     <p class="mb-1 text-muted small">¿Tienes algo que decir sobre esta receta?</p>
-                                    <a href="/login" class="link-brand fw-semibold">Inicia sesión para comentar</a>
+                                    <a href="login" class="link-brand fw-semibold">Inicia sesión para comentar</a>
                                 </div>
                             </NotAuthorized>
                         </AuthorizeView>
@@ -300,8 +300,8 @@
     private string mensajeExito = string.Empty;
     private string mensajeError = string.Empty;
 
-    private void VolverARecetas() => navigation.NavigateTo("/recetas");
-    private void IrAEditar() => navigation.NavigateTo($"/recetas/editar/{Id}");
+    private void VolverARecetas() => navigation.NavigateTo("recetas");
+    private void IrAEditar() => navigation.NavigateTo($"recetas/editar/{Id}");
 
     protected override async Task OnInitializedAsync()
     {
@@ -319,7 +319,7 @@
 
         if (receta == null)
         {
-            navigation.NavigateTo("/recetas");
+            navigation.NavigateTo("recetas");
         }
     }
 
@@ -387,7 +387,7 @@
 
         if (resultado)
         {
-            navigation.NavigateTo("/recetas");
+            navigation.NavigateTo("recetas");
         }
         else
         {
